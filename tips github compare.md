@@ -1,3 +1,5 @@
+# github compare 功能小贴士
+
 每个项目都有一个自己的 compare 界面
 
 以 [csswg-drafts](https://github.com/w3c/csswg-drafts/) 项目为例：

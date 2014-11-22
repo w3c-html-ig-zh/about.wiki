@@ -1,6 +1,6 @@
 # 翻译须知
 
-首先，我们在 [github](https://https://github.com/) 开展翻译的相关工作。翻译的内容来自 [W3C Github] 的项目。翻译的产出会放在 [W3C HTML 中文兴趣组 Github](https://https://github.com/w3c-html-ig-zh/)。
+首先，我们在 [github](https://github.com/) 开展翻译的相关工作。翻译的内容来自 [W3C Github] 的项目。翻译的产出会放在 [W3C HTML 中文兴趣组 Github](https://github.com/w3c-html-ig-zh/)。
 
 [附带一个中文的git教材](http://gitimmersion.googol.im/index.html)
 
@@ -9,7 +9,7 @@
 * 【确定翻译内容】建议以一份规范为颗粒度，特殊的项目可以特殊考虑，比如：
   * 将多份规范合并成一组规范，或
   * 把一份大的规范拆分成多份小规范
-* 【创建项目】在 [W3C HTML 中文兴趣组 Github](https://https://github.com/w3c-html-ig-zh/) 为这份/组规范创建一个项目
+* 【创建项目】在 [W3C HTML 中文兴趣组 Github](https://github.com/w3c-html-ig-zh/) 为这份/组规范创建一个项目
   * 名字尽量和来源项目的名字匹配
   * 直接把 `gh-pages` 设置为主分支，已便将来直接发布为 `github.io` 的网页
 * 【初始化文件结构】把最新的静态文件直接复制到新创建的项目

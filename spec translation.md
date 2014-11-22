@@ -1,3 +1,5 @@
+# 翻译须知
+
 首先，我们在 [github](https://https://github.com/) 开展翻译的相关工作。翻译的内容来自 [W3C Github] 的项目。翻译的产出会放在 [W3C HTML 中文兴趣组 Github](https://https://github.com/w3c-html-ig-zh/)。
 
 [附带一个中文的git教材](http://gitimmersion.googol.im/index.html)

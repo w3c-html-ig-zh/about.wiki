@@ -4,6 +4,8 @@
 
 [附带一个中文的git教材](http://gitimmersion.googol.im/index.html)
 
+小组之前是在 [ig/zh/wiki](https://www.w3.org/html/ig/zh/wiki/Main_Page) 上开展工作的，大家可以查阅小组[之前已有的翻译内容](https://www.w3.org/html/ig/zh/wiki/%E7%BF%BB%E8%AF%91)
+
 ## 翻译流程简介
 
 * 【确定翻译内容】建议以一份规范为颗粒度，特殊的项目可以特殊考虑，比如：

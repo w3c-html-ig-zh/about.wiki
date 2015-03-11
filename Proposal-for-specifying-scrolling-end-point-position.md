@@ -1,3 +1,3 @@
-## Use Case Description
-## Real Sites
+## Use Case
+## Applicable Sites and Current Solution
 ## Possible Solution: New Property

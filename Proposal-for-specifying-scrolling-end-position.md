@@ -8,8 +8,7 @@ A Web developer might want to specify the end position of a scroll event, esp. o
 
 http://spark.apache.org/docs/latest/graphx-programming-guide.html
 
-点一个标题，第一次的时候会跳到 “正确” 的位置，如果点击第二次同样的链接就
-跳不到了，他用的脚本是
+When we click a title, at the first time it will jump into the 'correct' position, however, the second time it won't. Related code is:
 
 ```
 function maybeScrollToHash() {
@@ -23,20 +22,19 @@ $(window.location.hash).offset().top);
 }
 ```
 
-监听的是 `hashchange`，可想而知。这个脚本太可以吐槽了（57 是写死的），另
-外，个人认为这个感觉还是比较像是应该用 CSS 解决的。
+The event listener is `hashchange`, I don't think it's a good solution (57 is a magic number). Meanwhile, in my opinion this kind of problems should be solved by CSS.
 
 2. GitHub source view
 
 https://github.com/v8/v8-git-mirror/blob/master/include/v8.h#L243
 
-这个也是 JS 实现的，代码在 `github-xxxxxxx.js`：
+This effect is also achived by javascript, following is the related code in `github-xxxxxxx.js`:
 
 ```
   $(window).scrollTop(s.offset().top - .33 * $(window).height())
 ```
 
-所以也有再次输入相同的地址的时候滚动到不一样位置的情形。
+So there is the same issue, same url may jump to different position. 
  
 ## Possible Solution: New Property
 
